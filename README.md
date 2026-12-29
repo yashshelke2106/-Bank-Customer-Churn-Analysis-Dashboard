@@ -21,7 +21,7 @@ A one-page Power BI report on 10,000 customers of a bank in France, Germany and 
 
 **Call inactive customers aged 40 to 59 first.** They are 1,769 people, 18% of the base, and 41% of everyone who left. Nearly half of that group has already gone.
 
-Then look at the customers with three or four products one by one. There are only 326, and something about how those products were sold or priced is going wrong.
+Then find out why customers with three or four products leave. There are only 326 of them, few enough to look at case by case.
 
 ## The report
 
